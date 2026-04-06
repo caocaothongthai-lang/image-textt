@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Image Text - Hình ảnh sang văn bản</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Tesseract.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">🖼️ Image Text</div>
+  <nav>
+    <a href="#">Công cụ</a>
+    <a href="#">Gói dịch vụ</a>
+    <a href="#">Đăng nhập</a>
+  </nav>
+</header>
+
+<main class="container">
+  <!-- GIỮ NGUYÊN TIÊU ĐỀ CHÍNH -->
+  <h1>Hình ảnh Sang Văn Bản</h1>
+
+  <p class="desc">
+    Chuyển đổi hình ảnh sang văn bản bằng công nghệ OCR trực tuyến.
+  </p>
+
+  <div class="upload-box" id="uploadBox">
+    <input type="file" id="imageInput" accept="image/*" hidden />
+    <button onclick="selectImage()">+ Tải tệp lên</button>
+    <p>Kéo & thả ảnh hoặc dán (Ctrl+V)</p>
+  </div>
+
+  <button class="convert-btn" onclick="startOCR()">✨ Chuyển đổi</button>
+
+  <div class="progress" id="progress"></div>
+
+  <div class="result">
+    <h3>Kết quả OCR</h3>
+    <textarea id="outputText" placeholder="Văn bản sẽ xuất hiện ở đây..."></textarea>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
